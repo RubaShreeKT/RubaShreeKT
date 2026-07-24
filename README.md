@@ -21,6 +21,8 @@
 
 ### Web Technologies
 
+* TypeScript
+* React
 * HTML
 * CSS
 * JavaScript
@@ -29,6 +31,7 @@
 
 * PSQL
 * MongoDB
+* Django
 
 ### Tools & Platforms
 
@@ -81,11 +84,7 @@ Tech Stack: IoT, Embedded Systems, Sensors, Microcontrollers, Cloud Services
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/RubaShreeKT
 * LinkedIn: https://www.linkedin.com/in/ruba-shree-k-t/
 
 ---
 
-### 💡 Favorite Quote
-
-"Success is the sum of small efforts repeated day in and day out."
