@@ -4,11 +4,11 @@
 
 ## 🚀 About Me
 
-* 💻 Passionate about Software Development and Problem Solving
-* ☕ Currently learning Java, Data Structures & Algorithms
+* 💻 Passionate about Software Development and AI-driven development
+* ☕ Currently learning Python, Java, Data Structures & Algorithms
 * 🗄️ Exploring DBMS, Operating Systems, and Computer Networks
 * 📚 Strong believer in continuous learning and hands-on projects
-* 🎯 Goal: To become a skilled Software Engineer through consistent practice and real-world project development
+* 🎯 Goal: To become a skilled professional through consistent practice and real-world project development
 
 ---
 
@@ -17,6 +17,7 @@
 ### Programming Languages
 
 * Java
+* Python
 * SQL
 
 ### Web Technologies
@@ -30,6 +31,7 @@
 ### Databases
 
 * PSQL
+* Neo4j
 * MongoDB
 * Django
 
@@ -46,6 +48,7 @@
 ## 📚 Currently Learning
 
 * Data Structures & Algorithms
+* Python with Data Science
 * Object-Oriented Programming in Java
 * Database Management Systems
 * Operating Systems
@@ -75,7 +78,7 @@ Tech Stack: IoT, Embedded Systems, Sensors, Microcontrollers, Cloud Services
 ## 📈 GitHub Goals
 
 * Solve DSA problems consistently
-* Build full-stack projects
+* Build projects through various technologies
 * Contribute to open-source projects
 * Strengthen software engineering fundamentals
 * Maintain a strong project portfolio
